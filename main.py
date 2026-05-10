@@ -74,3 +74,4 @@ query = "What is this document about?"
 result = rag_chain.invoke(query)
 
 print("Answer:", result)
+print("Persisting vector store...")
